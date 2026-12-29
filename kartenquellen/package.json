@@ -1,0 +1,14 @@
+{
+  "name": "das-jahrhundert-karte",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build": "node scripts/build-provinces.mts && node scripts/build-cities.mts"
+  },
+  "dependencies": {
+    "d3-delaunay": "6.0.4",
+    "d3-geo": "3.1.2",
+    "polygon-clipping": "0.15.7"
+  }
+}

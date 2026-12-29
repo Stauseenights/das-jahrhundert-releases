@@ -1,0 +1,25 @@
+Kartendaten von „Das Jahrhundert“
+
+world_1800.geojson
+  Grenzen und Staaten um 1800 aus „historical-basemaps“ von André Ourednik,
+  unverändert übernommen (Commit 514abfd56647cf474350a701092ddc17cbadd449).
+  https://github.com/aourednik/historical-basemaps
+  Lizenz: GNU General Public License, Version 3 (COPYING.txt).
+
+provinces.json und cities.json
+  Von Jan Laue im Jahr 2026 aus world_1800.geojson abgeleitet und verändert:
+  Gebiete per Skript in Provinzen geteilt, Namen eingedeutscht, Nachbarschaften
+  und Küsten berechnet, Inseln ergänzt, Orte den Provinzen zugeordnet. Die
+  Provinzen sind eine Spielkonstruktion und keine historische Karte.
+  Lizenz: GNU General Public License, Version 3 (COPYING.txt).
+
+  Quelldaten, Skripte und Bauanleitung:
+  https://github.com/Stauseenights/das-jahrhundert-releases/tree/main/kartenquellen
+
+islands_1800.geojson und alle ne_50m_*.geojson
+  Natural Earth, gemeinfrei. https://www.naturalearthdata.com/
+  terrain.json ist nur daraus erzeugt.
+
+Für diese Kartendaten gibt es keine Gewährleistung, siehe Abschnitte 15 und 16
+der Lizenz. Sie dürfen nach den Regeln der GPL-3.0 genutzt, verändert und
+weitergegeben werden.
